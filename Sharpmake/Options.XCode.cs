@@ -174,6 +174,7 @@ namespace Sharpmake
                     CPP14,
                     CPP17,
                     CPP20,
+                    CPP23,
                     GNU98,
                     GNU11,
                     GNU14,
