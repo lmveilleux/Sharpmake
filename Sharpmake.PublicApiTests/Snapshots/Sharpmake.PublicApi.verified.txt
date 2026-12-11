@@ -1464,13 +1464,14 @@ namespace Sharpmake
                     Cpp1z = 5,
                     Cpp17 = 6,
                     Cpp20 = 7,
-                    Gnupp98 = 8,
-                    Gnupp03 = 9,
-                    Gnupp11 = 10,
-                    Gnupp14 = 11,
-                    Gnupp1z = 12,
-                    Gnupp17 = 13,
-                    Gnupp20 = 14,
+                    Cpp23 = 8,
+                    Gnupp98 = 9,
+                    Gnupp03 = 10,
+                    Gnupp11 = 11,
+                    Gnupp14 = 12,
+                    Gnupp1z = 13,
+                    Gnupp17 = 14,
+                    Gnupp20 = 15,
                 }
                 public enum DataLevelLinking
                 {
@@ -2646,11 +2647,12 @@ namespace Sharpmake
                     CPP17 = 3,
                     CPP20 = 4,
                     CPP23Preview = 5,
-                    GNU98 = 6,
-                    GNU11 = 7,
-                    GNU14 = 8,
-                    GNU17 = 9,
-                    Latest = 10,
+                    CPP23 = 6,
+                    GNU98 = 7,
+                    GNU11 = 8,
+                    GNU14 = 9,
+                    GNU17 = 10,
+                    Latest = 11,
                 }
                 public enum CreateHotPatchableCode
                 {
@@ -3433,11 +3435,12 @@ namespace Sharpmake
                     CPP14 = 2,
                     CPP17 = 3,
                     CPP20 = 4,
-                    GNU98 = 5,
-                    GNU11 = 6,
-                    GNU14 = 7,
-                    GNU17 = 8,
-                    GNU20 = 9,
+                    CPP23 = 5,
+                    GNU98 = 6,
+                    GNU11 = 7,
+                    GNU14 = 8,
+                    GNU17 = 9,
+                    GNU20 = 10,
                 }
                 public class CustomBuildSettings : Sharpmake.Strings
                 {

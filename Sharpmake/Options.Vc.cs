@@ -1260,6 +1260,12 @@ namespace Sharpmake
                     [DevEnvVersion(minimum = DevEnv.vs2022)]
                     CPP23Preview,
 
+                    /// <summary>
+                    /// ISO C++23 Standard
+                    /// </summary>
+                    [DevEnvVersion(minimum = DevEnv.vs2026)]
+                    CPP23,
+
                     GNU98,
                     GNU11,
                     [DevEnvVersion(minimum = DevEnv.vs2015)]

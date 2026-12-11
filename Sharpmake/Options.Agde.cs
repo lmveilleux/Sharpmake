@@ -445,6 +445,14 @@ namespace Sharpmake
                     Cpp20,
 
                     /// <summary>
+                    /// C++23
+                    /// </summary>
+                    /// <remarks>
+                    /// C++23 Language Standard.
+                    /// </remarks>
+                    Cpp23,
+
+                    /// <summary>
                     /// C++98 (GNU Dialect)
                     /// </summary>
                     /// <remarks>

@@ -347,6 +347,7 @@ namespace Sharpmake.Generators.VisualStudio
                 //    CPP17                                   LanguageStandard="stdcpp17"                                    /std:c++17
                 //    CPP20                                   LanguageStandard="stdcpp20"                                    /std:c++20
                 //    CPP23Preview                            LanguageStandard="stdcpp23"                             /std:c++23preview
+                //    CPP23                                   LanguageStandard="stdcpp23"                                    /std:c++23
                 //    GNU98                                   LanguageStandard=""
                 //    GNU11                                   LanguageStandard=""
                 //    GNU14                                   LanguageStandard="stdcpp14"                                    /std:c++14
@@ -360,6 +361,7 @@ namespace Sharpmake.Generators.VisualStudio
                 Options.Option(Options.Vc.Compiler.CppLanguageStandard.CPP17, () => { context.Options["LanguageStandard"] = "stdcpp17"; context.CommandLineOptions["LanguageStandard"] = "/std:c++17"; }),
                 Options.Option(Options.Vc.Compiler.CppLanguageStandard.CPP20, () => { context.Options["LanguageStandard"] = "stdcpp20"; context.CommandLineOptions["LanguageStandard"] = "/std:c++20"; }),
                 Options.Option(Options.Vc.Compiler.CppLanguageStandard.CPP23Preview, () => { context.Options["LanguageStandard"] = "stdcpp23"; context.CommandLineOptions["LanguageStandard"] = "/std:c++23preview"; }),
+                Options.Option(Options.Vc.Compiler.CppLanguageStandard.CPP23, () => { context.Options["LanguageStandard"] = "stdcpp23"; context.CommandLineOptions["LanguageStandard"] = "/std:c++23"; }),
                 Options.Option(Options.Vc.Compiler.CppLanguageStandard.GNU98, () => { context.Options["LanguageStandard"] = FileGeneratorUtilities.RemoveLineTag; context.CommandLineOptions["LanguageStandard"] = FileGeneratorUtilities.RemoveLineTag; }),
                 Options.Option(Options.Vc.Compiler.CppLanguageStandard.GNU11, () => { context.Options["LanguageStandard"] = FileGeneratorUtilities.RemoveLineTag; context.CommandLineOptions["LanguageStandard"] = FileGeneratorUtilities.RemoveLineTag; }),
                 Options.Option(Options.Vc.Compiler.CppLanguageStandard.GNU14, () => { context.Options["LanguageStandard"] = "stdcpp14"; context.CommandLineOptions["LanguageStandard"] = "/std:c++14"; }),
